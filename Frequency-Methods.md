@@ -2,7 +2,7 @@ The method conducts embedding in frequency space with DWT + DCT transform. This 
 
 ## Test Result
 This method shows it is not robust to size or aspect ratio change but robust to noise, color filter, brightness and jpg compress.
-For better doc reading, we compres all images in this page, but the test is taken for 1920x1080 original image.
+For better doc reading, we compress all images in this page, but the test is taken for 1920x1080 original image.
 
 > * Input Image: 1960x1080 Image
 > * Watermark: 64bits, string expression "qingquan"
