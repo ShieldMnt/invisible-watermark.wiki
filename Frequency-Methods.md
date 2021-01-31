@@ -1,6 +1,6 @@
 The method conducts embedding in frequency space with DWT + DCT transform. This method runs fast and can be used for tracking the upload user. At the same time, it is sensitive to image size change.
 
-Below is the test result and method process of DWT + DCT method. As for DWT + DCT + SVD method, the test result is almost same as this method, but it runs 3x slow due to svd complications.
+Below is the test result and method process of DWT + DCT method. As for DWT + DCT + SVD method, the test result is almost same with this method, but it runs slower due to svd complications.
 
 ## Test Result
 This method shows it is not robust to size or aspect ratio change but robust to noise, color filter, brightness and jpg compress.
