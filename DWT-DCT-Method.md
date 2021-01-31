@@ -8,6 +8,7 @@ For better doc reading, we compres all images in this page, but the test is take
 * Watermark: 64bits, string expression "qingquan"
 * Encode Time: 350ms
 * Decode Time: 150-200ms
+* Parameters: only take U frame to keep image quality, ```scale=36```
 
 **Watermarked Image**
 
